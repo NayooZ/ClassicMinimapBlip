@@ -1,0 +1,9 @@
+## Title: |TInterface/Addons/ClassicMinimapBlip/icon:16:16|t ClassicMinmapBlip
+## Notes: Restores your minimap gathering icons to the classic smaller ones.|n|cffbbbbbbBy Nayo|r|n|n|cff82c5ffUsage: /cmb on|off|r
+## X-License: MIT
+## Category: Map & Minimap
+## Author: Nayo
+## Interface: 50502
+## Version: 1.0.0
+
+ClassicMinimapBlip.lua
